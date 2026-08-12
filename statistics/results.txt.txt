@@ -1,0 +1,5 @@
+Basin area: 19506.7 km²
+Maximum observed surface-water extent: 872 km²
+Surface-water coverage: 4.47%
+Extracted surface-water polygons: 7493
+Largest extracted polygon: 713.099 km²
